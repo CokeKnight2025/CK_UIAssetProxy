@@ -1,0 +1,5 @@
+{
+    "name": "CK.CloudPost",
+    "rootNamespace": "CK.CloudPost",
+    "references": ["UnityEngine.UI", "CK.UIAssetProxy.Runtime", "CK.UIAssetProxy.DynamicAtlas", "CK.DynamicAtlas.Runtime"]
+}

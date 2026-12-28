@@ -1,0 +1,13 @@
+{
+  "name": "com.ck.uiassetproxy",
+  "version": "0.1.0",
+  "displayName": "CK UI Asset Proxy",
+  "description": "Asynchronous UI asset binding with per-view ownership, stale request cancellation and live asset replacement.",
+  "unity": "2022.3",
+  "author": { "name": "CK" },
+  "keywords": ["ui", "ugui", "assetbundle"],
+  "dependencies": {
+    "com.unity.modules.assetbundle": "1.0.0",
+    "com.unity.modules.ui": "1.0.0"
+  }
+}

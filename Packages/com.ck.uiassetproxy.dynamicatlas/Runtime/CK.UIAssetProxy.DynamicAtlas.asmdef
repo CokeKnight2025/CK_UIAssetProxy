@@ -1,0 +1,5 @@
+{
+  "name": "CK.UIAssetProxy.DynamicAtlas",
+  "rootNamespace": "CK.UIAssetProxy.Atlas",
+  "references": ["CK.UIAssetProxy.Runtime", "CK.DynamicAtlas.Runtime", "UnityEngine.UI"]
+}

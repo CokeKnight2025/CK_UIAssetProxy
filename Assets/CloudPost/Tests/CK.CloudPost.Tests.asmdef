@@ -1,0 +1,6 @@
+{
+    "name": "CK.CloudPost.Tests",
+    "references": ["UnityEngine.UI", "CK.UIAssetProxy.Runtime", "CK.UIAssetProxy.DynamicAtlas", "CK.DynamicAtlas.Runtime", "CK.CloudPost"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

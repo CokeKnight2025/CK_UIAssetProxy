@@ -1,0 +1,7 @@
+{
+  "name": "CK.UIAssetProxy.Tests.PlayMode",
+  "rootNamespace": "CK.UIAssetProxy.Tests.PlayMode",
+  "references": ["CK.UIAssetProxy.Runtime"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

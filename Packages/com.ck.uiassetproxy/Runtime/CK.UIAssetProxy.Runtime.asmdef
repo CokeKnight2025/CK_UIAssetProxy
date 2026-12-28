@@ -1,0 +1,5 @@
+{
+  "name": "CK.UIAssetProxy.Runtime",
+  "rootNamespace": "CK.UIAssetProxy.Runtime",
+  "noEngineReferences": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CK.UIAssetProxy.Editor",
+  "rootNamespace": "CK.UIAssetProxy.Editor",
+  "references": ["CK.UIAssetProxy.Runtime"],
+  "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,102 @@
+{
+    "items": [
+        {
+            "key": "skin/enamel",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/keycap",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/ledger",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/locator",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/paper",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/socket",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        },
+        {
+            "key": "skin/ticket",
+            "border": {
+                "x": 24.0,
+                "y": 24.0,
+                "z": 24.0,
+                "w": 24.0
+            },
+            "pivot": {
+                "x": 0.5,
+                "y": 0.5
+            },
+            "pixelsPerUnit": 100.0
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+enamel,56,56,1411
+keycap,56,56,1096
+ledger,56,56,1394
+locator,56,56,1128
+paper,56,56,872
+socket,56,56,584
+ticket,56,56,1283

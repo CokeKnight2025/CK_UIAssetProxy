@@ -1,0 +1,8 @@
+{
+  "name": "CK.UIAssetProxy.Tests.Editor",
+  "rootNamespace": "CK.UIAssetProxy.Tests.Editor",
+  "references": ["CK.UIAssetProxy.Runtime", "CK.UIAssetProxy.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
