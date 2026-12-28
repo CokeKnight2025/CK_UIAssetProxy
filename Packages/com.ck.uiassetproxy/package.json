@@ -1,6 +1,7 @@
 {
   "name": "com.ck.uiassetproxy",
   "version": "0.1.0",
+  "license": "MulanPSL-2.0",
   "displayName": "CK UI Asset Proxy",
   "description": "Asynchronous UI asset binding with per-view ownership, stale request cancellation and live asset replacement.",
   "unity": "2022.3",

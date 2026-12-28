@@ -1,5 +1,7 @@
 # CK UI Asset Proxy
 
+本项目的原创代码和文档采用[木兰宽松许可证第 2 版](LICENSE)（`MulanPSL-2.0`）。[定制 uGUI](Packages/com.unity.ugui/LICENSE.md)、[示例字体](Assets/Resources/CloudPost/Fonts/THIRD-PARTY-NOTICES.md)和 [Dynamic Atlas 中的第三方组件](Packages/com.ck.dynamicatlas/THIRD-PARTY-NOTICES.md)沿用各自的许可。
+
 用 Unity **2022.3.62f3** 打开仓库根目录，加载 [CloudPost.unity](Assets/Scenes/CloudPost.unity) 并 Play。项目使用 URP 14.0.12、定制 uGUI、CK UI Asset Proxy 和 CK Dynamic Atlas。场景运行时创建 UI，编辑模式只显示启动组件。
 
 ## 云港速递 · 这也能寄？

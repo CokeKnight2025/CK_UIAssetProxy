@@ -2,6 +2,7 @@
   "name": "com.ck.uiassetproxy.dynamicatlas",
   "displayName": "CK UI Asset Proxy • Dynamic Atlas",
   "version": "0.1.0",
+  "license": "MulanPSL-2.0",
   "unity": "2022.3",
   "description": "Dynamic Atlas sprite leases, Resources textures and live region diagnostics.",
   "dependencies": {
