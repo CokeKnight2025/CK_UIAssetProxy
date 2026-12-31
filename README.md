@@ -1,6 +1,24 @@
 # CK UI Asset Proxy
 
-本项目的原创代码和文档采用[木兰宽松许可证第 2 版](LICENSE)（`MulanPSL-2.0`）。[定制 uGUI](Packages/com.unity.ugui/LICENSE.md)、[示例字体](Assets/Resources/CloudPost/Fonts/THIRD-PARTY-NOTICES.md)和 [Dynamic Atlas 中的第三方组件](Packages/com.ck.dynamicatlas/THIRD-PARTY-NOTICES.md)沿用各自的许可。
+简体中文 · **[English README（英文版文档）](README_EN.md)**
+
+CK UI Asset Proxy 让 Unity 的 `Image` 和 `RawImage` 按资源键异步加载图片。《云港速递》用 4,096 件货物演示快速翻页、图集重排和资源释放。打开图集后，可以同时看到货架上的图标和它们在 GPU 纹理中的位置。
+
+## 《云港速递》实机演示
+
+[观看中文版](Design/CloudPost/Media/cloud-post-zh.mp4) · [Watch in English](Design/CloudPost/Media/cloud-post-en.mp4)　每段 32 秒，1080p，含游戏音乐和音效。
+
+[![装齐货物起航，打开图集查看飞行中货物的纹理区域。点击观看中文视频。](Design/CloudPost/Media/cloud-post-zh.gif)](Design/CloudPost/Media/cloud-post-zh.mp4)
+
+| 时间 | 看点 |
+| --- | --- |
+| 00:00 | 按运单定位三件货物，装齐后起航。 |
+| 00:07 | 开启自动发货，逐级加速到 X20。 |
+| 00:12 | 打开图集，启动 4,096 件货物遍历。 |
+| 00:16 | 在货物飞行时重排图集，再翻页查看货架。 |
+| 00:30 | 货物落地后，图集回到 7 个 UI 区域和 18 个货物区域。 |
+
+## 快速开始
 
 用 Unity **2022.3.62f3** 打开仓库根目录，加载 [CloudPost.unity](Assets/Scenes/CloudPost.unity) 并 Play。项目使用 URP 14.0.12、定制 uGUI、CK UI Asset Proxy 和 CK Dynamic Atlas。场景运行时创建 UI，编辑模式只显示启动组件。
 
@@ -12,7 +30,6 @@
 
 - 左上角「自动发货」会接手续单、等到整页图片就绪后依次装货和起航。点击「停止自动」保留进度。单页超时会暂停。EN / 中文切换本次游戏的界面语言，保留订单和自动状态。右上角控制声音。
 - 旁边的金色倍率按钮按 **X1 → X2 → X5 → X10 → X20 → X1** 循环，发货中也能切。倍率缩短自动装货与起航的等待时间，实际吞吐受帧率和异步加载影响。高速时每单仍会触发喷发，飞行物理、手动遍历间隔及加载超时保持原速。X5 起减少密集音效。[高速发货预览](Design/CloudPost/Unity-Fast.png)
-
 - 点飞艇、按空格或点「再塞一件」喷出 64 件。每三单自动爆仓 8 秒。点「连续爆仓」后可以再次点击停止。
 - 点「跨库随机」切换到「同图连发」，点货架或图集中的图标选择要重复发射的货物。观察实例数和区域数的区别。
 - 按 F2 或点「图集」查看真正的 GPU 图集。标题统计当前已加载的货物尺寸种数，不含 UI。点击区域能查键、引用数和实际像素矩形。UI 和货物分别显示同一次采样的可用区域数和引用数。重排后按逻辑键继续追踪。占用读自分配器，包含分配开销，不代表显存节省比例。
@@ -20,7 +37,7 @@
 
 ![Unity 离屏渲染](Design/CloudPost/Unity-Dock.png)
 
-[English](Design/CloudPost/Unity-English.png) · [爆仓与图集检查](Design/CloudPost/Unity-Atlas.png)
+[英文版文档](README_EN.md) · [英文演示视频](Design/CloudPost/Media/cloud-post-en.mp4) · [英文界面截图](Design/CloudPost/Unity-English.png) · [爆仓与图集检查](Design/CloudPost/Unity-Atlas.png)
 
 ## 数据与构建
 
@@ -62,3 +79,7 @@ Select-String -Path .\Logs\WindowsCheck.log -SimpleMatch '[CloudPost.Check]'
 ```
 
 通过条件包括首屏预热完成、切换英文、X20 自动发货 1 单、起航喷出 64 枚并完成 4,096 键遍历、重排后首格和账本绑定新图集、九宫格边距不变、无加载失败。停稳后应有 7 个 UI 区域与 18 个货物区域，货物的 19 份引用中有一件被运单与货架共享。峰值会随帧率变化。
+
+## 许可
+
+本项目的原创代码和文档采用[木兰宽松许可证第 2 版](LICENSE)（`MulanPSL-2.0`）。[定制 uGUI](Packages/com.unity.ugui/LICENSE.md)、[示例字体](Assets/Resources/CloudPost/Fonts/THIRD-PARTY-NOTICES.md)和 [Dynamic Atlas 中的第三方组件](Packages/com.ck.dynamicatlas/THIRD-PARTY-NOTICES.md)沿用各自的许可。
