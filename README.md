@@ -6,9 +6,9 @@ CK UI Asset Proxy 让 Unity 的 `Image` 和 `RawImage` 按资源键异步加载�
 
 ## 《云港速递》实机演示
 
-[观看中文版](Design/CloudPost/Media/cloud-post-zh.mp4) · [Watch in English](Design/CloudPost/Media/cloud-post-en.mp4)　每段 32 秒，1080p，含游戏音乐和音效。
+![《云港速递》32 秒完整演示，依次展示装货起航、X20 自动发货、遍历 4,096 件货物和图集重排。](Design/CloudPost/Media/cloud-post-zh.webp)
 
-[![装齐货物起航，打开图集查看飞行中货物的纹理区域。点击观看中文视频。](Design/CloudPost/Media/cloud-post-zh.gif)](Design/CloudPost/Media/cloud-post-zh.mp4)
+32 秒循环动图 · [中文有声视频（1080p）](Design/CloudPost/Media/cloud-post-zh.mp4) · [English video (1080p)](Design/CloudPost/Media/cloud-post-en.mp4) · [6 秒 GIF 预览](Design/CloudPost/Media/cloud-post-zh.gif)
 
 | 时间 | 看点 |
 | --- | --- |

@@ -6,9 +6,9 @@ CK UI Asset Proxy lets Unity's `Image` and `RawImage` load assets asynchronously
 
 ## Cloud Post in action
 
-[Watch in English](Design/CloudPost/Media/cloud-post-en.mp4) · [观看中文版](Design/CloudPost/Media/cloud-post-zh.mp4) · 32 seconds each, 1080p, with game music and sound effects.
+![Full 32-second Cloud Post demo showing a delivery, X20 auto shipping, a sweep of all 4,096 items and live atlas repacking.](Design/CloudPost/Media/cloud-post-en.webp)
 
-[![Load an order, launch the airship and inspect the live atlas. Click for the English video.](Design/CloudPost/Media/cloud-post-en.gif)](Design/CloudPost/Media/cloud-post-en.mp4)
+32-second loop · [English video with sound (1080p)](Design/CloudPost/Media/cloud-post-en.mp4) · [中文有声视频（1080p）](Design/CloudPost/Media/cloud-post-zh.mp4) · [6-second GIF preview](Design/CloudPost/Media/cloud-post-en.gif)
 
 | Time | What to watch |
 | --- | --- |
